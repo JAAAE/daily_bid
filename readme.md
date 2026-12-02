@@ -5,7 +5,7 @@
 [![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75.svg)](https://plotly.com/python/)
 [![GitHub Actions](https://img.shields.io/badge/Automation-GitHub%20Actions-blueviolet.svg)](https://github.com/features/actions)
 
-**Daily Bid** 是一套針對測繪、空間資訊與地理資訊領域打造的政府電子採購網「決標公告」自動爬取與視覺化儀表板系統。系統透過 GitHub Actions 定期抓取最新決標標案、清洗並彙整至 Excel，再由 **Streamlit + Plotly** 提供檢索、匯出與互動式圖表分析介面。
+**Daily Bid** 是一套政府電子採購網「決標公告」自動爬取與視覺化儀表板系統。系統透過 GitHub Actions 定期抓取最新決標標案、清洗並彙整至 Excel，再由 **Streamlit + Plotly** 提供檢索、匯出與互動式圖表分析介面。
 
 ---
 
