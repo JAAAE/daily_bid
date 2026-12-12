@@ -41,7 +41,7 @@ daily_bid/
 │   └── workflows/
 │       └── daily_crawl.yml        # GitHub Actions 平日排程自動爬取
 ├── data/
-│   └── 採購網_決標彙整.xlsx        # 標案數據儲存檔 (Excel 格式)
+│   └── 採購網_決標彙整.xlsx        # 標案資料儲存檔 (Excel 格式)
 ├── app.py                         # Streamlit + Plotly 視覺化 Web 介面
 ├── crawler.py                     # 決標標案爬蟲與清洗邏輯
 ├── requirements.txt               # Python 依賴套件清單
